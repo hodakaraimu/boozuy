@@ -1,0 +1,7 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="yurtmod"
+version="2.0.0"
+displayName="Yurt Mod"
